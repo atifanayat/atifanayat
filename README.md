@@ -1,183 +1,238 @@
-<!-- GitHub Profile README for Atif Anayat -->
+# 👋 Hey, I'm Atif Anayat
 
-# Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px" height="25px"> I'm Atif Anayat
+\<div align="center">
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=435&lines=Flutter+Developer;UI%2FUX+Designer;Firebase+Specialist;Clean+Code+Advocate" alt="Typing SVG" />
-</div>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=F5C542&center=true&vCenter=true&width=600&lines=Flutter+Developer+%F0%9F%93%B1;UI%2FUX+Enthusiast+%F0%9F%8E%A8;Firebase+Developer+%E2%98%81%EF%B8%8F;Aspiring+Full-Stack+Engineer+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=23\&duration=3000\&pause=1000\&color=F5C542\&center=true\&vCenter=true\&width=600\&lines=Flutter+Developer+%F0%9F%93%B1;UI%2FUX+Enthusiast+%F0%9F%8E%A8;Firebase+Developer+%E2%98%81%EF%B8%8F;Aspiring+Full-Stack+Engineer+%F0%9F%9A%80)" alt="Typing SVG" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=atifanayat&label=Profile%20Views&color=FFD700&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/atifanayat?label=Followers&style=flat-square&color=FFD700&labelColor=000000" />
-</p>
+\<br/>
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&border=true&quoteColor=FFD700&authorColor=FFFFFF&backgroundColor=000000&symbolColor=FFD700" alt="Dev Quote" />
-</p>
+Building beautiful apps, writing clean code, and turning ideas into reality.
 
----
+\<br/>
 
-## 🧠 About Me
+\<a href="[https://github.com/atifanayat](https://github.com/atifanayat)">
+\<img src="[https://komarev.com/ghpvc/?username=atifanayat&style=for-the-badge&color=F5C542&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=atifanayat\&style=for-the-badge\&color=F5C542\&label=PROFILE+VIEWS)" />
+\</a>
+\<a href="[https://github.com/atifanayat?tab=followers](https://github.com/atifanayat?tab=followers)">
+\<img src="[https://img.shields.io/github/followers/atifanayat?style=for-the-badge&color=F5C542&labelColor=101010&logo=github&label=FOLLOWERS](https://img.shields.io/github/followers/atifanayat?style=for-the-badge\&color=F5C542\&labelColor=101010\&logo=github\&label=FOLLOWERS)" />
+\</a>
 
-> *"I turn ☕ into clean & responsive code - crafting pixel-perfect Flutter experiences."*
+\<br/>\<br/>
 
-I'm a **Flutter Developer** and **Aspiring Full-Stack Engineer** passionate about creating elegant, high-performance mobile applications. Currently working on ERP Flutter Project and learning Web API in ASP.NET Core to expand my full-stack capabilities.
 
-**Core Philosophy:**
-- 🎯 **User-Centric Design** — Every interaction should feel natural and delightful  
-- ⚡ **Performance First** — Optimize for speed without compromising functionality  
-- 🏗️ **Clean Architecture** — Scalable, maintainable, and testable code  
-- 🔄 **Continuous Learning** — Stay ahead of the curve with emerging technologies  
+
+\
+
+
+\</div>
 
 ---
 
-## 🛠️ Technical Expertise
+## 🧑‍💻 About Me
 
-<div align="center">
+```yaml
+name: Atif Anayat
+role: Flutter Developer
+currently_learning:
+  - ASP.NET Core Web API
+  - Advanced Flutter Development
+  - Full-Stack Engineering
+interests:
+  - Mobile App Development
+  - UI/UX Design
+  - Firebase & Backend Integration
+  - Clean Architecture
+currently_building: ERP Flutter Application
+goal: Become a skilled Full-Stack Engineer
+```
 
-### **Primary Stack**
-<img src="https://skillicons.dev/icons?i=flutter,firebase,react,html,css&theme=light" />
+I'm a passionate **Flutter Developer** who enjoys creating modern, responsive, and user-friendly mobile applications.
 
-### **Programming Languages**
-<img src="https://skillicons.dev/icons?i=dart,python,java,cpp,cs&theme=light" />
+I love transforming ideas into practical digital products with clean architecture, smooth animations, and thoughtful UI/UX.
 
-### **Development Tools**
-<img src="https://skillicons.dev/icons?i=postman,git,github,mysql,figma,vscode,androidstudio&theme=light" />
+Currently expanding my skills in **ASP.NET Core Web API** and backend development to become a well-rounded Full-Stack Engineer.
 
+> 💡 "Great software isn't just about writing code. It's about solving real problems beautifully."
 
-</div>
+---
+
+## ⚡ Tech Stack & Tools
+
+### 📱 Mobile Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark](https://skillicons.dev/icons?i=flutter,dart,firebase\&theme=dark)" />
+\</p>
+
+### 💻 Programming Languages
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,cpp,cs&theme=dark](https://skillicons.dev/icons?i=python,java,cpp,cs\&theme=dark)" />
+\</p>
+
+### 🌐 Web Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,dotnet&theme=dark](https://skillicons.dev/icons?i=html,css,react,dotnet\&theme=dark)" />
+\</p>
+
+### 🛠️ Tools & Platforms
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,mysql&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,mysql\&theme=dark)" />
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+\<div align="center">
+
+\<table>
+\<tr>
+\<td width="33%" valign="top">
+
+### 🧠 Digital Doppelgänger
+
+An AI-powered digital twin designed to learn from user data and mimic personality.
+
+**Tech Stack**
+
+- Flutter
+- AI APIs
+- Firebase
+
+**Status:** Completed
+
+\</td>
+\<td width="33%" valign="top">
+
+### ⏳ Time Capsule
+
+A memory-keeping application to securely save notes, memories, and media for the future.
+
+**Tech Stack**
+
+- Flutter
+- Hive
+- Encryption
+
+**Status:** Completed
+
+\</td>
+\<td width="33%" valign="top">
+
+### ✅ TickTickr
+
+A productivity application combining smart to-do lists, notes, and local notifications.
+
+**Tech Stack**
+
+- Flutter
+- Hive
+- Local Notifications
+
+**Status:** Completed
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
 
 ---
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atifanayat&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFD700&text_color=FFFFFF" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=atifanayat&theme=dark&hide_border=true&background=000000&stroke=FFD700&ring=FFD700&fire=FFD700&currStreakLabel=FFFFFF" />
-</div>
+\<div align="center">
 
----
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=atifanayat&show_icons=true&theme=transparent&hide_border=true&title_color=F5C542&icon_color=F5C542&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=atifanayat\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=F5C542\&icon_color=F5C542\&text_color=C9D1D9\&rank_icon=github)" />
 
-## 🌟 Current Focus
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=atifanayat&theme=transparent&hide_border=true&ring=F5C542&fire=F5C542&currStreakLabel=F5C542&sideLabels=C9D1D9](https://github-readme-streak-stats.herokuapp.com/?user=atifanayat\&theme=transparent\&hide_border=true\&ring=F5C542\&fire=F5C542\&currStreakLabel=F5C542\&sideLabels=C9D1D9)" />
 
-<div align="center">
+\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=atifanayat&layout=compact&theme=transparent&hide_border=true&title_color=F5C542&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=atifanayat\&layout=compact\&theme=transparent\&hide_border=true\&title_color=F5C542\&text_color=C9D1D9)" />
 
-| 📖 **Learning** | 📈 **Building** | 🚀 **Goals** |
-|:---|:---|:---|
-| - Web API in **ASP.NET Core** <br> - Advanced **Flutter State Management** <br> - **RESTful API** Integration <br> - Database **Design & Optimization** | - **ERP Flutter Project** (Full System) <br> - **AI Chatbot** with Flutter + Free AI APIs <br> - Cross-platform **Notes App** with Firebase <br> - Personal **Developer Portfolio** | - Master **Full-Stack Development** <br> - Contribute to **Open Source** Projects <br> - Build **Scalable Mobile Apps** <br> - Share **Knowledge** with Community |
-
-</div>
-
-
----
-
-## 💡 Development Insights
-
-<details>
-<summary><b>🔧 My Development Process</b></summary>
-
-```mermaid
-graph LR
-    A[Research] --> B[Design]
-    B --> C[Prototype]
-    C --> D[Develop]
-    D --> E[Test]
-    E --> F[Deploy]
-    F --> G[Iterate]
-    G --> A
-```
-
-1. **Research** — Understand user needs and market gaps
-2. **Design** — Wireframes, UI mockups, and animations
-3. **Prototype** — Validate with real user feedback
-4. **Develop** — Clean, modular, and testable code
-5. **Test** — Manual + automated cross-device testing
-6. **Deploy** — Use CI/CD for smooth rollouts
-7. **Iterate** — Keep improving with feedback and data
-
-</details>
-
-<details>
-<summary><b>🎨 Design Philosophy</b></summary>
-
-* **Minimalism** — Less clutter, more focus
-* **Consistency** — Cohesive design system
-* **Accessibility** — Everyone deserves a great experience
-* **Performance** — Design with speed in mind
-* **Emotion** — Let design feel human and engaging
-
-</details>
-
----
-
-## 🏆 Featured Projects
-
-<div align="center">
-
-| 🧑‍💻 **Digital Doppelgänger** | ⏳ **Time Capsule App** | ✅ **TickTickr App** |
-|:---:|:---:|:---:|
-| Create your AI-powered **digital twin** that learns from your data and mimics your personality | Save memories, notes, and media to be unlocked in the **future** | Smart **to-do & notes app** with local notifications |
-| `Flutter` `AI APIs` `Firebase` | `Flutter` `Hive` `Encryption` | `Flutter` `Local Notifications` `Hive` |
-| ✅ **Completed**  |✅ **Completed**  | ✅ **Completed** |
-
-</div>
+\</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=atifanayat&theme=react-dark&hide_border=true&bg_color=000000&color=FFD700&line=FFD700&point=FFFFFF" />
-</div>
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=atifanayat&bg_color=0D1117&color=F5C542&line=F5C542&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=atifanayat\&bg_color=0D1117\&color=F5C542\&line=F5C542\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+
+\</div>
 
 ---
 
-## 🌐 Connect & Collaborate
+## 🎯 What I'm Working On
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a)](https://www.linkedin.com/in/muhammad-a-8b2485257/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=1a1a1a)](https://www.facebook.com/profile.php?id=100060710821624)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1a1a)](https://www.instagram.com/atifanayat_/?igsh=MWQzYzR5MmRqMjZ2OQ%3D%3D#)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=1a1a1a)](https://www.tiktok.com/@atifanayt?_t=ZS-8zRRnhk3hXr&_r=1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a1a)](mailto:atifanayat10@gmail.com)
-
-</div>
-
+| 📚 Learning               | 🛠️ Building        | 🎯 Goals                  |
+| :------------------------ | :------------------ | :------------------------ |
+| ASP.NET Core Web API      | ERP Flutter Project | Full-Stack Development    |
+| Advanced State Management | AI Chatbot          | Open Source Contributions |
+| REST API Integration      | Firebase Notes App  | Scalable Applications     |
+| Database Design           | Developer Portfolio | Continuous Learning       |
 
 ---
 
-## 🎯 Ask Me About
+## 🧩 My Development Philosophy
 
-<div align="center">
+- 🎨 **Design Matters:** Build interfaces that feel intuitive and beautiful.
+- ⚡ **Performance First:** Keep applications fast and responsive.
+- 🏗️ **Clean Architecture:** Write maintainable and reusable code.
+- 🔍 **Attention to Detail:** Care about every small interaction.
+- 📚 **Keep Learning:** Improve a little with every project.
 
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](https://dart.dev)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org)
-[![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)](https://docs.microsoft.com/dotnet/csharp)
+---
 
-</div>
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, learning new things, and collaborating on interesting projects.
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/muhammad-a-8b2485257/](https://www.linkedin.com/in/muhammad-a-8b2485257/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-F5C542?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010](https://img.shields.io/badge/LinkedIn-Connect-F5C542?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=101010)" />
+\</a>
+
+\<a href="[https://www.facebook.com/profile.php?id=100060710821624](https://www.facebook.com/profile.php?id=100060710821624)">
+\<img src="[https://img.shields.io/badge/Facebook-Follow-F5C542?style=for-the-badge&logo=facebook&logoColor=white&labelColor=101010](https://img.shields.io/badge/Facebook-Follow-F5C542?style=for-the-badge\&logo=facebook\&logoColor=white\&labelColor=101010)" />
+\</a>
+
+\<a href="[https://www.instagram.com/atifanayat\_/](https://www.instagram.com/atifanayat_/)">
+\<img src="[https://img.shields.io/badge/Instagram-Follow-F5C542?style=for-the-badge&logo=instagram&logoColor=white&labelColor=101010](https://img.shields.io/badge/Instagram-Follow-F5C542?style=for-the-badge\&logo=instagram\&logoColor=white\&labelColor=101010)" />
+\</a>
+
+\<a href="[https://www.tiktok.com/@atifanayt](https://www.tiktok.com/@atifanayt)">
+\<img src="[https://img.shields.io/badge/TikTok-Follow-F5C542?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=101010](https://img.shields.io/badge/TikTok-Follow-F5C542?style=for-the-badge\&logo=tiktok\&logoColor=white\&labelColor=101010)" />
+\</a>
+
+\<a href="mailto\:atifanayat10\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Say_Hello-F5C542?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010](https://img.shields.io/badge/Email-Say_Hello-F5C542?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=101010)" />
+\</a>
+
+\</div>
 
 ---
 
 ## ☕ Support My Work
 
-<div align="center">
+\<div align="center">
 
-If you find my projects helpful or want to support my open-source contributions:
+If you like my work and want to support my open-source journey:
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black&labelColor=1a1a1a)](https://buymeacoffee.com/atifanayatw)
+\<a href="[https://buymeacoffee.com/atifanayatw](https://buymeacoffee.com/atifanayatw)"> \<img src="[https://img.shields.io/badge/Buy_Me_A_Coffee-Support_My_Work-F5C542?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black&labelColor=101010](https://img.shields.io/badge/Buy_Me_A_Coffee-Support_My_Work-F5C542?style=for-the-badge\&logo=buy-me-a-coffee\&logoColor=black\&labelColor=101010)" /> \</a>
 
-</div>
+\<br/>\<br/>
 
----
+### ⭐ If you find my repositories useful, consider giving them a star!
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=FFD700&animation=twinkling&fontColor=FFFFFF" />
-</div>
+\<br/>
 
-<div align="center">
-  <i>⭐ Star my repositories if you find them useful!</i>
-</div>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:101010,100\:F5C542](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:101010,100\:F5C542)" width="100%" />
+
+**Thanks for visiting my profile! Happy Coding 💛**
+
+\</div>
